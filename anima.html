@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <title>Document</title>
+    <style>
+      img {
+        width: 150px;
+        height: auto;
+      }
+      #car {
+        animation-name: start;
+        animation-duration: 10s;
+        animation-delay: 0s;
+        animation-timing-function: linear;
+        animation-iteration-count: infinite;
+        animation-direction: alternate;
+        animation-fill-mode: both;
+      }
+      @keyframes start {
+        from {
+          transform: translateX(0px);
+        }
+        to {
+          transform: translateX(1000px);
+        }
+      }
+      #cycle {
+        animation-name: startCar;
+        animation-duration: 10s;
+        animation-delay: 0s;
+        animation-timing-function: ease;
+        animation-iteration-count: infinite;
+        animation-direction: alternate;
+      }
+      @keyframes startCar {
+        0% {
+          transform: translateX(0px);
+        }
+        100% {
+          transform: translateX(1000px);
+        }
+        150% {
+          transform: translateX(1000px);
+        }
+      }
+      #bus {
+        animation-name: demo;
+        animation-duration: 10s;
+        animation-delay: 0s;
+        animation-timing-function: ease-in;
+        animation-iteration-count: 5;
+        animation-direction: reverse;
+      }
+      @keyframes demo {
+        from {
+          transform: translateX(0px);
+        }
+        to {
+          transform: translateX(1000px);
+        }
+      }
+      #ship {
+        animation-name: ship;
+        animation-duration: 10s;
+        animation-delay: 0s;
+        animation-timing-function: ease-in-out;
+        animation-iteration-count: 4;
+        animation-direction: reverse;
+      }
+      #ship:hover {
+        animation-play-state: paused;
+      }
+      @keyframes ship {
+        from {
+          transform: translateX(0px);
+        }
+        to {
+          transform: translateX(1000px);
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <img id="car" src="car.jpg" alt="error" /><br />
+    <img id="cycle" src="cycle.png" alt="error" /><br />
+    <img id="bus" src="bus.png" alt="error" /><br />
+    <img id="ship" src="ship.jpg" alt="error" />
+  </body>
+</html>
